@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ed"><title>Nihongo Journey | 日本語の旅</title><style>
+:root{color-scheme:light;--bg:#f6f3ed;--paper:#fffdfa;--ink:#252722;--muted:#686e65;--line:#e4e0d8;--accent:#a5343d;--accent-soft:#f6e8e7;--good:#246b50;--good-bg:#e6f3eb;--bad:#9d333b;--bad-bg:#fae9e9;--shadow:0 12px 40px #33301b0a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}button,input{font:inherit}button{cursor:pointer;touch-action:manipulation;color:inherit}button:focus-visible{outline:3px solid #ac7783;outline-offset:3px}button:disabled{cursor:default}header{max-width:780px;margin:auto;padding:21px 20px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px}.mark{width:37px;height:37px;border:1px solid var(--accent);border-radius:50%;display:grid;place-items:center;color:var(--accent);font-size:21px;font-weight:650}.brand strong{font-size:16px;letter-spacing:-.03em}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.08em}nav{display:flex;gap:5px}nav button,.smallbtn{background:transparent;border:1px solid transparent;border-radius:9px;padding:8px 10px;color:var(--muted);font-size:13px;font-weight:650}nav button.active{background:var(--paper);border-color:var(--line);color:var(--ink)}main{max-width:780px;margin:auto;padding:0 18px 30px}.top{display:flex;justify-content:space-between;gap:12px;align-items:end;margin:10px 0 9px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:750}.stage-name{font-weight:720;font-size:17px;margin-top:3px}.counter{white-space:nowrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}.track{height:6px;border-radius:20px;background:var(--line);overflow:hidden}.track span{display:block;background:var(--accent);height:100%;border-radius:20px;transition:width .25s}.stats{display:flex;gap:14px;justify-content:space-between;font-size:12px;color:var(--muted);margin:8px 0 15px}.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:24px;min-height:420px}.question{text-align:center;padding:10px 0 20px}.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}.prompt{font-size:14px;color:var(--muted);margin:0 0 11px}.target{font-size:clamp(35px,8vw,72px);line-height:1.28;letter-spacing:.025em;font-weight:560;overflow-wrap:anywhere;white-space:pre-line}.target.long{font-size:clamp(24px,5.3vw,40px);letter-spacing:0}.target[lang=ja],.jp{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP",Meiryo,system-ui,sans-serif}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opt{border:1px solid var(--line);background:var(--paper);border-radius:13px;min-height:63px;padding:11px 9px;font-weight:620;font-size:clamp(16px,4vw,23px);line-height:1.3;overflow-wrap:anywhere;position:relative}.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}.opt.correct{background:var(--good-bg);border-color:#85b49e;color:var(--good)}.opt.wrong{background:var(--bad-bg);border-color:#d6a0a4;color:var(--bad)}.opt.dim{opacity:.64}.skip{width:100%;background:transparent;border:0;color:var(--muted);font-size:14px;padding:13px 8px 0}.feedback{border-top:1px solid var(--line);margin-top:17px;padding-top:15px}.status{font-weight:750;font-size:15px;margin-bottom:7px}.status.good{color:var(--good)}.status.bad{color:var(--bad)}.reading{font-size:23px;font-weight:690;line-height:1.35;overflow-wrap:anywhere}.meaning{font-size:15px;font-weight:600;margin-top:3px}.explain{color:var(--muted);font-size:14px;margin:6px 0 13px}.primary{background:var(--accent);color:white;border:0;border-radius:12px;min-height:49px;padding:12px 16px;font-weight:700;width:100%}.primary:hover{filter:brightness(.93)}.secondary{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:9px 13px;font-size:14px;font-weight:650}.feedback-actions{display:flex;gap:8px;align-items:center;margin-top:13px}.feedback-actions .primary{flex:1}.teach{text-align:center;padding:20px 0}.teach .target{margin:8px 0 3px}.teach .reading{margin:5px 0}.teach .explain{max-width:480px;margin:14px auto 22px}.mini-note{font-size:12px;color:var(--muted);margin:13px 3px;text-align:center}.screen[hidden],[hidden]{display:none!important}.overview h2{font-size:22px;margin:12px 0 5px}.overview p{color:var(--muted);font-size:14px;margin:0 0 15px}.section{border:1px solid var(--line);background:var(--paper);border-radius:15px;padding:15px;margin-bottom:9px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.section h3{margin:0;font-size:16px}.section .meta{font-size:12px;color:var(--muted)}.section .track{margin-top:9px}.group-list{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}.group-chip{font-size:12px;border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:5px 8px;color:var(--muted)}.group-chip.current{border-color:var(--accent);color:var(--accent)}.group-chip.passed{color:var(--good);border-color:#b1ccbb}.group-chip:disabled{opacity:.6}.notice{font-size:13px;color:var(--muted);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:13px;margin:12px 0}.weak-list{display:flex;gap:7px;flex-wrap:wrap}.weak{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:15px}.actions{display:flex;flex-wrap:wrap;gap:8px}.foot{font-size:11px;color:var(--muted);text-align:center;margin-top:14px}.toast{margin:10px 0 0;color:var(--good);font-size:13px}.session{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums} @media(max-width:480px){header{padding:15px 15px 10px}main{padding:0 12px 22px}.card{padding:18px 14px;border-radius:18px;min-height:0}.question{padding:8px 0 18px}.stats{gap:7px;font-size:11px}.brand small{font-size:10px}.opt{min-height:61px}.target{font-size:57px}.target.long{font-size:28px}.feedback-actions .secondary{padding:10px 8px}.feedback{margin-top:13px}.stage-name{font-size:15px}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1a1c1a;--paper:#222521;--ink:#f2eee6;--muted:#b0b4a9;--line:#3a3e37;--accent:#e39a9d;--accent-soft:#422b2e;--good:#a2d8b8;--good-bg:#233b30;--bad:#f1a8ad;--bad-bg:#472a2e;--shadow:none}.primary{color:#281b1c}.opt.correct{border-color:#527e64}.opt.wrong{border-color:#926169}}
+</style></head><body><header><div class="brand"><div class="mark" lang="ja">日</div><div><strong>Nihongo Journey</strong><small>日本語の旅 · JAPONŠTINA NA CESTU</small></div></div><nav aria-label="Navigace"><button id="navStudy" class="active">Studium</button><button id="navMap">Pokrok</button></nav></header><main><div id="storageNotice" class="notice" hidden>Prohlížeč nepovolil místní úložiště. Učení funguje, ale před zavřením si v sekci Pokrok ulož zálohu.</div><div id="importNotice" class="notice" hidden role="status"></div><section id="study" class="screen"><div class="top"><div><div id="stageNum" class="eyebrow"></div><div id="stageName" class="stage-name"></div></div><div id="groupCount" class="counter"></div></div><div class="track" role="progressbar" aria-label="Pokrok aktuální skupiny" id="progress"><span id="bar"></span></div><div class="stats"><span id="totalStat"></span><span id="sessionStat"></span></div><article id="card" class="card" aria-live="polite"></article><div class="mini-note" id="modeNote"></div></section><section id="overview" class="screen overview" hidden><h2>Tvoje cesta</h2><p>Nové skupiny se odemykají podle zvládnuté látky. Starší se dál vracejí k opakování.</p><div id="roadmap"></div><h2>Co potřebuje procvičit</h2><p>Znaky a výrazy s nejčastějšími chybami, včetně dříve procvičovaných položek.</p><div id="weakList" class="section weak-list"></div><h2>Nastavení a záloha</h2><div class="section"><p>Pokrok se ukládá v tomto prohlížeči po každé odpovědi. Zálohu můžeš přenést na jiné zařízení. Nevyžaduje účet.</p><div class="actions"><button class="secondary" id="export">Uložit zálohu</button><button class="secondary" id="import">Načíst zálohu</button><button class="secondary" id="reset">Začít od nuly</button><input id="file" type="file" accept="application/json,.json" hidden></div><div class="toast" id="toast" role="status"></div></div><div class="notice">Kurz je vlastní cestovní osnova pro začátečníky, nikoli oficiální kopie učebnice Marugoto. Zápis je záměrně v kana (hiragana a katakana), bez povinného kanji. Romaji se ukazuje po odpovědi, nebo při výkladu nového znaku.</div></section><div class="foot">日本語の旅 · Učení po malých krocích</div></main><script>
+'use strict';
+const $=id=>document.getElementById(id); const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const groups=[],items=[],byId={}; const stages=[['Hiragana','Základní znaky'],['Hiragana +','Znělé hlásky a kombinace'],['Katakana','Základní znaky'],['Katakana +','Znělé hlásky a kombinace'],['Cestovní slovní zásoba','První slova v kana'],['Čísla a čas','Ceny, hodiny, minuty a dny'],['Částice a gramatika','Stavba japonské věty'],['Praktické lekce','Situace na cestě']];
+function group(stage,name){const g={id:groups.length,stage,name,items:[]};groups.push(g);return g}function add(g,x){x.id=x.id||`${g.id}:${g.items.length}`;x.group=g.id;g.items.push(x);items.push(x);byId[x.id]=x;return x}
+const base=[['Samohlásky','あ:a い:i う:u え:e お:o'],['Řada K','か:ka き:ki く:ku け:ke こ:ko'],['Řada S','さ:sa し:shi す:su せ:se そ:so'],['Řada T','た:ta ち:chi つ:tsu て:te と:to'],['Řada N','な:na に:ni ぬ:nu ね:ne の:no'],['Řada H','は:ha ひ:hi ふ:fu へ:he ほ:ho'],['Řada M','ま:ma み:mi む:mu め:me も:mo'],['Řada Y a W','や:ya ゆ:yu よ:yo わ:wa を:wo ん:n'],['Řada R','ら:ra り:ri る:ru れ:re ろ:ro']];
+const voiced=[['Řada G','が:ga ぎ:gi ぐ:gu げ:ge ご:go'],['Řada Z','ざ:za じ:ji ず:zu ぜ:ze ぞ:zo'],['Řada D','だ:da ぢ:ji づ:zu で:de ど:do'],['Řady B a P','ば:ba び:bi ぶ:bu べ:be ぼ:bo ぱ:pa ぴ:pi ぷ:pu ぺ:pe ぽ:po']];
+const combo=[['K a G','きゃ:kya きゅ:kyu きょ:kyo ぎゃ:gya ぎゅ:gyu ぎょ:gyo'],['S a J','しゃ:sha しゅ:shu しょ:sho じゃ:ja じゅ:ju じょ:jo'],['Č a N','ちゃ:cha ちゅ:chu ちょ:cho にゃ:nya にゅ:nyu にょ:nyo'],['H a B','ひゃ:hya ひゅ:hyu ひょ:hyo びゃ:bya びゅ:byu びょ:byo'],['P, M a R','ぴゃ:pya ぴゅ:pyu ぴょ:pyo みゃ:mya みゅ:myu みょ:myo りゃ:rya りゅ:ryu りょ:ryo']];
+const kat=s=>[...s].map(c=>String.fromCharCode(c.charCodeAt(0)+96)).join('');
+const tips={'る':'Dole má smyčku; ろ ji nemá.','ろ':'Na rozdíl od る nemá dole smyčku.','め':'Má uzavřenou spodní smyčku, ale na rozdíl od ぬ nemá další malou koncovou smyčku.','ぬ':'Na rozdíl od め má navíc malou koncovou smyčku.','き':'Porovnej se さ: き má nahoře dva vodorovné tahy.','さ':'Porovnej se き: さ má nahoře jeden vodorovný tah.','わ':'Vpravo je oblouk, na rozdíl od koncové smyčky ね.','ね':'Na konci má malou smyčku.','シ':'Dva krátké tahy jsou spíš vodorovné; dlouhý tah jde zdola nahoru. ン má jen jeden krátký tah.','ツ':'Dva krátké tahy jsou spíš svislé; dlouhý tah jde shora dolů.','ソ':'Jeden krátký tah je spíše svislý a dlouhý jde shora dolů.','ン':'Jeden krátký tah je spíše vodorovný a dlouhý jde zdola nahoru.','を':'Dnes se obvykle vyslovuje o. Jako částici jej zapisujeme wo.','ヲ':'Historicky wo; dnes převážně o. V běžných slovech je vzácné.','ん':'Nosová hláska n, která může stát na konci slova.'};
+const near={'る':['ろ','れ','ら'],'ろ':['る','ら','れ'],'め':['ぬ','ね','の'],'ぬ':['め','ね','の'],'き':['さ','ち','け'],'さ':['き','ち','せ'],'シ':['ツ','ン','ソ'],'ツ':['シ','ソ','ン'],'ソ':['ン','ツ','シ'],'ン':['ソ','シ','ツ'],'ク':['ケ','タ','ワ'],'ワ':['ウ','ク','フ'],'じょ':['しょ','じゅ','じゃ'],'ぴゅ':['びゅ','ぴょ','ひゅ'],'びゅ':['ぴゅ','びょ','びゃ']};
+function kanaGroups(stage,defs,isKat,kind){for(const [name,str] of defs){const g=group(stage,name);for(const token of str.split(' ')){let [j,r]=token.split(':');if(isKat)j=kat(j);let e=tips[j];if(!e&&kind==='combo'){const tail=j.slice(-1),small=isKat?{'ャ':'ya','ュ':'yu','ョ':'yo'}:{'ゃ':'ya','ゅ':'yu','ょ':'yo'};e=`Malé ${tail} (${small[tail]}) se spojuje s předchozím znakem do jedné slabiky. ${/[ぱぴぷぺぽパピプペポ]/.test(j)?'Kroužek vytváří hlásku p.':/[がぎぐげござじずぜぞだぢづでどばびぶべぼガギグゲゴザジズゼゾダヂヅデドバビブベボ]/.test(j)?'Dvě čárky značí znělou hlásku.':''}`}if(!e&&kind==='voice')e=/[ぱぴぷぺぽパピプペポ]/.test(j)?'Malý kroužek (handakuten) mění řadu H na P.':'Dvě malé čárky (dakuten) označují znělou hlásku.';if(!e)e=`Znak ${j} patří do ${isKat?'katakany':'hiragany'}. Čte se ${r}.`;add(g,{id:'k:'+j,type:'kana',j,r,e,meaning:'Fonetický znak, nemá samostatný význam.',script:isKat?'kat':'hir',kind})}}}
+kanaGroups(0,base,false,'base');kanaGroups(1,voiced,false,'voice');kanaGroups(1,combo,false,'combo');kanaGroups(2,base,true,'base');kanaGroups(3,voiced,true,'voice');kanaGroups(3,combo,true,'combo');
+function special(stage,name,arr){let g=group(stage,name);for(const [j,r,m,e] of arr)add(g,{id:'v:'+j,type:'word',j,r,meaning:m,e})}
+special(1,'Malé っ a délka samohlásek',[['きっぷ','kippu','Jízdenka · ticket','Malé っ zdvojuje následující souhlásku: pp.'],['がっこう','gakkō','Škola · school','Malé っ zdvojuje k; こう se čte kō.'],['おかあさん','okāsan','Maminka · mother','Dvě a značí dlouhou samohlásku.'],['おとうさん','otōsan','Tatínek · father','とう se zde čte tō, s dlouhým o.']]);
+special(3,'Dlouhé samohlásky a výpůjčky',[['コーヒー','kōhī','Káva · coffee','Čára ー prodlužuje předchozí samohlásku.'],['ホテル','hoteru','Hotel · hotel','Přejatá slova se obvykle píší katakanou.'],['チケット','chiketto','Vstupenka / jízdenka · ticket','Malé ッ zdvojuje t.'],['ファイル','fairu','Soubor · file','Malé ァ ve ファ vytváří fa.'],['バス','basu','Autobus · bus','Dvě čárky mění ハ na バ.'],['コンビニ','konbini','Obchod se smíšeným zbožím · convenience store','Zkrácené anglické convenience store.']]);
+// Put hiragana groups before katakana groups even though special groups were appended.
+groups.sort((a,b)=>a.stage-b.stage||a.id-b.id);groups.forEach((g,i)=>{g.id=i;g.items.forEach(x=>x.group=i)});
+function vocab(stage,name,lines){const g=group(stage,name);for(const line of lines.trim().split('\n')){const [j,r,cz,en,e='']=line.split('|');add(g,{id:'w:'+j,type:'word',j,r,meaning:`${cz} · ${en}`,cz,en,e:e||`V praxi: ${j} (${r}) = ${cz}.`})}}
+vocab(4,'Pozdravy a zdvořilost',`こんにちは|konnichiwa|Dobrý den|hello|Koncové は se v tomto pozdravu čte wa.
+おはようございます|ohayō gozaimasu|Dobré ráno|good morning|Zdvořilý ranní pozdrav.
+こんばんは|konbanwa|Dobrý večer|good evening|Koncové は se čte wa.
+ありがとうございます|arigatō gozaimasu|Děkuji|thank you|Zdvořilé poděkování.
+すみません|sumimasen|Promiňte / s dovolením|excuse me|Použiješ při oslovení, omluvě i poděkování za drobnou pomoc.
+おねがいします|onegaishimasu|Prosím|please|Zdvořilá žádost nebo objednávka.
+はい|hai|Ano|yes
+いいえ|iie|Ne|no`);
+vocab(4,'Nádraží a orientace',`えき|eki|Nádraží / stanice|station|でんしゃ je vlak, えき je stanice.
+でんしゃ|densha|Vlak|train|Elektrický vlak. Stanice je えき.
+きっぷ|kippu|Jízdenka|ticket|Malé っ zdvojuje p.
+ちず|chizu|Mapa|map
+かいさつ|kaisatsu|Kontrola jízdenek / turnikety|ticket gates
+まどぐち|madoguchi|Přepážka|ticket counter|Na nádraží například přepážka pro nákup jízdenek.
+のりば|noriba|Nástupiště / místo nástupu|boarding area
+しゅっぱつ|shuppatsu|Odjezd|departure
+とうちゃく|tōchaku|Příjezd|arrival
+いりぐち|iriguchi|Vchod|entrance
+でぐち|deguchi|Východ|exit`);
+vocab(4,'Hotel a letiště',`よやく|yoyaku|Rezervace|reservation|ホテルのよやく = rezervace hotelu.
+かぎ|kagi|Klíč|key|Není to rezervace (よやく).
+へや|heya|Pokoj|room
+くうこう|kūkō|Letiště|airport
+ひこうき|hikōki|Letadlo|airplane
+にもつ|nimotsu|Zavazadla|luggage
+パスポート|pasupōto|Cestovní pas|passport
+チェックイン|chekkuin|Přihlášení / check-in|check-in`);
+vocab(4,'Restaurace a konbini',`みず|mizu|Voda|water
+おちゃ|ocha|Čaj|tea
+ごはん|gohan|Rýže / jídlo|rice / meal
+さかな|sakana|Ryba|fish
+にく|niku|Maso|meat
+やさい|yasai|Zelenina|vegetables
+のみもの|nomimono|Nápoj|drink
+たべもの|tabemono|Jídlo|food
+おべんとう|obentō|Krabičkové jídlo|boxed meal
+レジ|reji|Pokladna|cash register
+ふくろ|fukuro|Taška / sáček|bag
+おかいけい|okaikei|Účet / placení|bill / checkout
+やすい|yasui|Levný|cheap|Například やすい きっぷ = levná jízdenka.`);
+vocab(4,'Směry, zdraví a užitečná slova',`みぎ|migi|Vpravo|right
+ひだり|hidari|Vlevo|left
+まっすぐ|massugu|Rovně|straight ahead
+ちかく|chikaku|Blízko|nearby
+おてあらい|otearai|Toaleta|restroom
+くすり|kusuri|Lék|medicine
+びょういん|byōin|Nemocnice|hospital
+いくら|ikura|Kolik to stojí|how much
+どこ|doko|Kde|where
+なに|nani|Co|what`);
+vocab(4,'Slovesa pro běžné situace',`いきます|ikimasu|Jdu / jedu|go
+きます|kimasu|Přicházím / přijíždím|come
+かえります|kaerimasu|Vracím se|return
+たべます|tabemasu|Jím|eat
+のみます|nomimasu|Piji|drink
+かいます|kaimasu|Kupuji|buy
+みます|mimasu|Dívám se|see / watch
+ききます|kikimasu|Poslouchám / ptám se|listen / ask
+わかります|wakarimasu|Rozumím|understand
+あります|arimasu|Je / existuje (neživé)|there is (inanimate)
+います|imasu|Je / nachází se (živé)|there is (animate)
+いります|irimasu|Potřebuji|need
+ください|kudasai|Dejte mi prosím|please give me`);
+vocab(5,'Čísla 0 až 10',`ゼロ|zero|0|zero
+いち|ichi|1|one
+に|ni|2|two
+さん|san|3|three
+よん|yon|4|four|Čtyři lze číst i shi; v běžném počítání často yon.
+ご|go|5|five
+ろく|roku|6|six
+なな|nana|7|seven|Sedm lze číst i shichi; v běžném počítání často nana.
+はち|hachi|8|eight
+きゅう|kyū|9|nine
+じゅう|jū|10|ten`);
+vocab(5,'Ceny a počítání lidí',`ひゃく|hyaku|100|one hundred
+さんびゃく|sanbyaku|300|three hundred|Změna h na b.
+ろっぴゃく|roppyaku|600|six hundred|Nepravidelné čtení.
+はっぴゃく|happyaku|800|eight hundred
+せん|sen|1 000|one thousand
+さんぜん|sanzen|3 000|three thousand
+いちまん|ichiman|10 000|ten thousand
+ひとり|hitori|Jedna osoba|one person|Nepravidelné počítání lidí.
+ふたり|futari|Dvě osoby|two people
+さんにん|sannin|Tři osoby|three people`);
+vocab(5,'Hodiny a denní doba',`いちじ|ichiji|1 hodina na hodinách|one o’clock
+よじ|yoji|4 hodiny na hodinách|four o’clock|Ne yonji.
+しちじ|shichiji|7 hodin na hodinách|seven o’clock|Obvyklé čtení shichiji.
+くじ|kuji|9 hodin na hodinách|nine o’clock|Ne kyūji.
+ごぜん|gozen|Dopoledne / AM|AM
+ごご|gogo|Odpoledne / PM|PM
+はん|han|Půl (po celé hodině)|half past
+なんじ|nanji|Kolik je hodin?|what time?
+ごごさんじ|gogo sanji|15:00|3 PM
+ごぜんはちじはん|gozen hachiji han|08:30|8:30 AM`);
+vocab(5,'Minuty',`いっぷん|ippun|1 minuta|one minute|Zdvojené p.
+にふん|nifun|2 minuty|two minutes
+さんぷん|sanpun|3 minuty|three minutes
+よんぷん|yonpun|4 minuty|four minutes
+ごふん|gofun|5 minut|five minutes
+ろっぷん|roppun|6 minut|six minutes|Zdvojené p, ne rokufun.
+ななふん|nanafun|7 minut|seven minutes
+はっぷん|happun|8 minut|eight minutes
+きゅうふん|kyūfun|9 minut|nine minutes
+じゅっぷん|juppun|10 minut|ten minutes|Také jippun.`);
+vocab(5,'Dny a termíny',`きょう|kyō|Dnes|today
+あした|ashita|Zítra|tomorrow
+きのう|kinō|Včera|yesterday
+げつようび|getsuyōbi|Pondělí|Monday
+かようび|kayōbi|Úterý|Tuesday
+すいようび|suiyōbi|Středa|Wednesday
+もくようび|mokuyōbi|Čtvrtek|Thursday
+きんようび|kin'yōbi|Pátek|Friday
+どようび|doyōbi|Sobota|Saturday
+にちようび|nichiyōbi|Neděle|Sunday`);
+function grammar(name,rows){const g=group(6,name);for(const [q,options,c,j,r,m,e] of rows)add(g,{type:'grammar',q,options,c,j,r,meaning:m,e})}
+grammar('Větné téma は a podmět が',[
+['わたし ___ チェコじん です。',['は','を','に','で'],0,'わたしは チェコじん です。','watashi wa chekojin desu','Jsem Čech / Češka. · I am Czech.','は označuje téma věty a jako částice se čte wa.'],
+['だれ ___ きますか。',['は','を','が','で'],2,'だれが きますか。','dare ga kimasu ka','Kdo přijde? · Who is coming?','が označuje podmět, zde neznámou osobu v otázce.'],
+['わたし ___ がくせい です。',['を','は','で','へ'],1,'わたしは がくせい です。','watashi wa gakusei desu','Jsem student. · I am a student.','は uvádí téma: pokud jde o mě, jsem student.'],
+['ねこ ___ います。',['を','で','へ','が'],3,'ねこが います。','neko ga imasu','Je tu kočka. · There is a cat.','が označuje podmět u います, vyjadřuje existenci živého tvora.'],
+['どれ ___ いいですか。',['が','を','で','に'],0,'どれが いいですか。','dore ga ii desu ka','Který je dobrý? · Which one is good?','が označuje tázaný podmět.'],
+['は ve větě わたしは… se čte:',['ha','ga','wa','wo'],2,'わたしは','watashi wa','Pokud jde o mě… · As for me…','Částice は se vyslovuje wa, v běžných slovech je to ha.']]);
+grammar('Předmět を, místo で a směr に / へ',[
+['みず ___ のみます。',['に','を','が','へ'],1,'みずを のみます。','mizu o nomimasu','Piji vodu. · I drink water.','を (vyslovuje se o) označuje přímý předmět činnosti.'],
+['レストラン ___ たべます。',['を','が','で','へ'],2,'レストランで たべます。','resutoran de tabemasu','Jím v restauraci. · I eat at a restaurant.','で označuje místo, kde probíhá činnost.'],
+['とうきょう ___ いきます。',['を','が','で','に'],3,'とうきょうに いきます。','tōkyō ni ikimasu','Jedu do Tokia. · I go to Tokyo.','に označuje cíl pohybu; v této větě lze použít také へ, které zde není mezi možnostmi.'],
+['バス ___ いきます。',['で','を','が','は'],0,'バスで いきます。','basu de ikimasu','Jedu autobusem. · I go by bus.','で označuje také dopravní prostředek.'],
+['ホテル ___ かえります。',['を','へ','が','で'],1,'ホテルへ かえります。','hoteru e kaerimasu','Vracím se do hotelu. · I return to the hotel.','へ se jako částice vyslovuje e a označuje směr pohybu.'],
+['えき ___ います。',['を','へ','に','で'],2,'えきに います。','eki ni imasu','Jsem na nádraží. · I am at the station.','に označuje místo existence nebo pobytu s います.']]);
+grammar('Čas, vztah a otázky',[
+['ごごさんじ ___ いきます。',['を','に','で','が'],1,'ごごさんじに いきます。','gogo sanji ni ikimasu','Půjdu v 15:00. · I will go at 3 PM.','に označuje konkrétní čas.'],
+['ホテル ___ かぎ',['を','で','へ','の'],3,'ホテルの かぎ','hoteru no kagi','Klíč od hotelu. · Hotel key.','の vyjadřuje vztah mezi podstatnými jmény.'],
+['これは なんです ___。',['か','を','に','で'],0,'これは なんですか。','kore wa nan desu ka','Co je to? · What is this?','か na konci zdvořilé věty vytváří otázku.'],
+['わたし ___ いきます。 (Já také.)',['が','を','も','で'],2,'わたしも いきます。','watashi mo ikimasu','Já také půjdu. · I will go too.','も znamená také.'],
+['えき ___ ホテルまで',['が','から','を','か'],1,'えきから ホテルまで','eki kara hoteru made','Od nádraží až k hotelu. · From the station to the hotel.','から znamená od, まで znamená do / až k.']]);
+grammar('Zdvořilá slovesa a zápor',[
+['たべます znamená:',['Jím / budu jíst','Nejím','Jedl jsem','Piji'],0,'たべます','tabemasu','Jíst · eat','Zdvořilý kladný nepastý tvar slovesa. Podle kontextu přítomnost nebo budoucnost.'],
+['のみません znamená:',['Piji','Pil jsem','Nepiji / nebudu pít','Nejedl jsem'],2,'のみません','nomimasen','Nepiji · do not drink','ません tvoří zdvořilý zápor v nepastém čase.'],
+['いきました znamená:',['Půjdu','Nešel jsem','Nepůjdu','Šel jsem / jel jsem'],3,'いきました','ikimashita','Šel jsem · went','ました označuje zdvořilý kladný minulý čas.'],
+['きのう たべませんでした。',['Včera jsem nejedl.','Dnes nejím.','Včera jsem jedl.','Zítra nebudu jíst.'],0,'きのう たべませんでした。','kinō tabemasen deshita','Včera jsem nejedl. · I did not eat yesterday.','ませんでした je zdvořilý minulý zápor.'],
+['みずを ___。 (Chci pít vodu.)',['のみます','のみたいです','のみません','のみました'],1,'みずを のみたいです。','mizu o nomitai desu','Chci pít vodu. · I want to drink water.','たい vyjadřuje vlastní přání něco dělat.'],
+['これを ___。 (Prosím o toto.)',['あります','いきます','ください','でした'],2,'これを ください。','kore o kudasai','Toto, prosím. · This one, please.','ください se používá při zdvořilé žádosti.']]);
+function sentences(name,rows){const g=group(7,name);for(const [m,en,r,tokens,e] of rows){const j=tokens.join(' ')+'。';add(g,{type:'sentence',j,r,meaning:m+' · '+en,cz:m,tokens,e})}}
+sentences('Nádraží a doprava',[
+['Kde je nádraží?','Where is the station?','eki wa doko desu ka',['えき','は','どこ','ですか'],'Téma は + tázací slovo どこ + ですか.'],
+['Jízdenku do Tokia, prosím.','A ticket to Tokyo, please.','tōkyō made no kippu o kudasai',['とうきょうまで','の','きっぷ','を','ください'],'まで označuje konečný cíl, を předmět žádosti.'],
+['V kolik hodin vlak odjíždí?','What time does the train leave?','densha wa nanji ni shuppatsu shimasu ka',['でんしゃ','は','なんじ','に','しゅっぱつしますか'],'に označuje konkrétní čas odjezdu.'],
+['Jedu autobusem.','I go by bus.','basu de ikimasu',['バス','で','いきます'],'で vyjadřuje dopravní prostředek.'],
+['Je tohle nástupiště?','Is this the boarding area?','koko wa noriba desu ka',['ここ','は','のりば','ですか'],'ここ znamená tady.'],
+['Kde je východ?','Where is the exit?','deguchi wa doko desu ka',['でぐち','は','どこ','ですか'],'でぐち = východ.']]);
+sentences('Konbini a restaurace',[
+['Toto, prosím.','This one, please.','kore o kudasai',['これ','を','ください'],'を označuje předmět žádosti.'],
+['Jsme dva.','There are two of us.','futari desu',['ふたり','です'],'ふたり je zvláštní tvar pro dvě osoby.'],
+['Kolik to stojí?','How much is this?','kore wa ikura desu ka',['これ','は','いくら','ですか'],'いくら se používá při dotazu na cenu.'],
+['Dám si vodu, prosím.','Water, please.','mizu o onegaishimasu',['みず','を','おねがいします'],'おねがいします je zdvořilá žádost.'],
+['Účet, prosím.','The bill, please.','okaikei o onegaishimasu',['おかいけい','を','おねがいします'],'おかいけい je účet či placení.'],
+['Nepotřebuji sáček.','I do not need a bag.','fukuro wa irimasen',['ふくろ','は','いりません'],'いりません je zdvořilý zápor slovesa potřebovat.']]);
+sentences('Hotel a orientace',[
+['Mám rezervaci.','I have a reservation.','yoyaku ga arimasu',['よやく','が','あります'],'が označuje to, co existuje; あります pro neživé věci.'],
+['Kde je toaleta?','Where is the restroom?','otearai wa doko desu ka',['おてあらい','は','どこ','ですか'],'おてあらい je zdvořilý výraz pro toaletu.'],
+['Je poblíž konbini?','Is there a convenience store nearby?','chikaku ni konbini ga arimasu ka',['ちかくに','コンビニ','が','ありますか'],'に označuje místo existence.'],
+['Nerozumím japonštině příliš dobře.','I do not understand Japanese very well.','nihongo ga amari wakarimasen',['にほんご','が','あまり','わかりません'],'あまり se často spojuje se záporem a znamená příliš / moc.'],
+['Mluvte prosím pomalu.','Please speak slowly.','yukkuri hanashite kudasai',['ゆっくり','はなして','ください'],'Sloveso v te-tvaru + ください vytváří žádost.'],
+['Kde je nemocnice?','Where is the hospital?','byōin wa doko desu ka',['びょういん','は','どこ','ですか'],'びょういん znamená nemocnice.']]);
+// Adaptive engine. Mastery requires repeated success, not merely seeing an item.
+const KEY='nihongo-journey-v1';const empty=()=>({version:1,step:0,total:0,correct:0,frontier:0,stats:{},historyImports:[],placement:false});
+function blank(){return {attempts:0,correct:0,wrong:0,streak:0,mask:0,last:-100,due:0,at:0,teach:false,seen:false}}
+function seed(){return empty()}
+function mergeHistory(s){try{const packet=location.hash.slice(1).replace(/^p=/,'');if(!packet)return;if(!/^[a-z0-9]+$/.test(packet)||packet.length%4!==0||packet.length>1600)throw Error('Neplatný import');const ids=Object.keys(byId),tag='chat-dec15';let count=0;if(!s.historyImports.includes(tag)){for(let i=0;i<packet.length;i+=4){const id=ids[parseInt(packet.slice(i,i+2),36)];if(!id)continue;const c=parseInt(packet[i+2],36),w=parseInt(packet[i+3],36);if(!c&&!w)continue;const x=s.stats[id]||blank();x.correct=Math.max(x.correct,c);x.wrong=Math.max(x.wrong,w);x.attempts=Math.max(x.attempts,x.correct+x.wrong);x.seen=true;if(x.last<0){x.mask|=c?1:0;x.teach=x.teach||w>=2} s.stats[id]=x;count++}s.historyImports.push(tag);if(s.frontier===0)s.placement=true}const n=$('importNotice');n.textContent=count?'Předchozí pokrok načten: '+count+' znaků a slovíček. Dosavadní výsledky na webu zůstaly zachovány.':'Předchozí pokrok už je uložen. Pokračuješ tam, kde jsi skončil.';n.hidden=false;try{localStorage.setItem(KEY,JSON.stringify(s));history.replaceState(null,'','/history-watchlist/nihongo/')}catch(e){n.textContent+=' Uložení do prohlížeče se nepodařilo.'}}catch(e){const n=$('importNotice');n.textContent='Předchozí pokrok se nepodařilo načíst. Aktuální výsledky zůstávají zachovány.';n.hidden=false}}
+function validate(raw){if(!raw||raw.version!==1||typeof raw.stats!=='object'||!raw.stats||Array.isArray(raw.stats))throw Error('Neplatná záloha');const s=empty(),num=(x,max=1e9)=>Number.isFinite(x)?Math.max(0,Math.min(max,Math.floor(x))):0;s.step=num(raw.step);s.total=num(raw.total);s.correct=num(raw.correct,s.total);s.frontier=num(raw.frontier,groups.length-1);s.historyImports=Array.isArray(raw.historyImports)?raw.historyImports.filter(x=>typeof x==='string').slice(0,30):[];s.placement=!!raw.placement;for(const [id,v] of Object.entries(raw.stats)){if(!byId[id]||!v||typeof v!=='object')continue;let x=blank();for(const k of ['attempts','correct','wrong','streak','mask','due','at'])x[k]=num(v[k],k==='at'?9e15:1e9);x.last=Number.isFinite(v.last)?Math.min(s.step,Math.max(-100,v.last)):-100;x.seen=!!v.seen||x.attempts>0;x.teach=!!v.teach;s.stats[id]=x}return s}
+let state;try{const raw=localStorage.getItem(KEY);state=raw?validate(JSON.parse(raw)):seed()}catch(e){state=seed();$('storageNotice').hidden=false}
+mergeHistory(state);
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));$('storageNotice').hidden=true}catch(e){$('storageNotice').hidden=false}}
+const st=x=>state.stats[x.id]||(state.stats[x.id]=blank());
+// Reverse questions for じ/ぢ and ず/づ are ambiguous in modern Japanese.
+const reversible=x=>x.type==='word'||(x.type==='kana'&&!['じ','ぢ','ず','づ','ジ','ヂ','ズ','ヅ','を','ヲ'].includes(x.j));
+function mastered(x){let v=st(x);return v.streak>=2&&v.correct>=2&&(!reversible(x)||(v.mask&3)===3)}
+function groupProgress(g){return g.items.filter(mastered).length}
+function advanceFrontier(){while(state.frontier<groups.length-1&&groupProgress(groups[state.frontier])===groups[state.frontier].items.length)state.frontier++;save()}
+let session={total:0,correct:0},current=null,reviewGroup=null,lastId=null,answered=false,selection=[],view='study';
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function pickWeighted(xs,weight){let n=Math.random()*xs.reduce((a,x)=>a+weight(x),0);for(const x of xs){n-=weight(x);if(n<=0)return x}return xs.at(-1)}
+function chooseItem(){advanceFrontier();if(state.placement&&reviewGroup===null){const hira=items.filter(x=>groups[x.group].stage===0&&st(x).last<0);if(hira.length){return pickWeighted(hira,x=>1+Math.min(8,st(x).wrong*2)+(st(x).seen?2:0))}state.placement=false;save()}const g=groups[reviewGroup??state.frontier],now=Date.now();const pool=g.items;if(reviewGroup===null&&state.frontier===groups.length-1&&groupProgress(g)===g.items.length){const all=items.filter(x=>x.id!==lastId),dueAll=all.filter(x=>st(x).at<=now||(!mastered(x)&&st(x).due<=state.step));const candidates=dueAll.length?dueAll:all;return pickWeighted(candidates,x=>1+Math.min(5,st(x).wrong)+(mastered(x)?0:6)+(st(x).at<=now?4:0));}const previously=groups.filter(z=>z.id<state.frontier&&z.id!==g.id).flatMap(z=>z.items).filter(x=>st(x).seen);const reviews=previously.filter(x=>x.id!==lastId&&(st(x).at<=now||(!mastered(x)&&st(x).due<=state.step)));const due=pool.filter(x=>st(x).seen&&x.id!==lastId&&((!mastered(x)&&st(x).due<=state.step)||(mastered(x)&&st(x).at<=now)));const active=pool.filter(x=>st(x).seen&&!mastered(x));const fresh=pool.filter(x=>!st(x).seen);let x;
+if(reviewGroup===null&&reviews.length&&Math.random()<.30)x=pickWeighted(reviews,z=>1+Math.min(5,st(z).wrong)+(mastered(z)?0:4)+Math.min(8,Math.max(0,(now-st(z).at)/86400000)));
+if(!x&&due.length)x=pickWeighted(due,z=>2+Math.min(5,st(z).wrong));
+if(!x&&fresh.length&&(active.length<4||!active.some(z=>z.id!==lastId)))x=fresh[0];
+if(!x){let candidates=pool.filter(z=>z.id!==lastId&&st(z).seen&&!mastered(z));if(!candidates.length&&fresh.length)x=fresh[0];else if(candidates.length)x=pickWeighted(candidates,z=>1+Math.max(0,5-(st(z).due-state.step))+Math.min(4,st(z).wrong));}
+if(!x){const candidates=pool.filter(z=>z.id!==lastId);x=pickWeighted(candidates.length?candidates:pool,z=>1+Math.min(5,st(z).wrong)+(st(z).at<=now?4:0));}return x}
+function direction(x){const v=st(x);if(!reversible(x))return 0;if(v.streak>0&&!(v.mask&1))return 0;if(v.streak>0&&!(v.mask&2))return 1;return Math.random()<.5?0:1}
+function getChoices(x,dir){let answer,others,prompt,target; if(x.type==='kana'){answer=dir?x.j:x.r;target=dir?x.r:x.j;prompt=dir?'Který znak odpovídá tomuto čtení?':'Jak se čte tento znak?';let nearby=(near[x.j]||[]).map(j=>byId['k:'+j]).filter(Boolean);let same=items.filter(z=>z.type==='kana'&&z.script===x.script&&z.kind===x.kind&&z.id!==x.id&&z.r!==x.r);let lockedSimilar=nearby.filter(z=>z.r!==x.r);let scoped=same.filter(z=>z.group<=state.frontier);others=[...lockedSimilar,...shuffle(same.filter(z=>z.group===x.group)),...shuffle(scoped),...shuffle(same)].map(z=>dir?z.j:z.r)}else{let label=z=>z.cz||z.meaning.split(' · ')[0];answer=dir?x.j:label(x);target=dir?label(x):x.j;prompt=dir?'Vyber japonský výraz.':'Co znamená tento výraz?';let same=items.filter(z=>z.type==='word'&&z.id!==x.id&&z.j!==x.j&&label(z)!==label(x));others=[...shuffle(same.filter(z=>z.group===x.group)),...shuffle(same.filter(z=>z.group<=state.frontier)),...shuffle(same)].map(z=>dir?z.j:label(z))}const choices=shuffle([answer,...[...new Set(others.filter(o=>o!==answer))].slice(0,3)]);return {target,prompt,choices,correct:choices.indexOf(answer)}}
+function next(){const x=chooseItem(),v=st(x);current={x,dir:direction(x),teaching:!(state.placement&&reviewGroup===null)&&(!v.seen||v.teach)};answered=false;selection=[];if(!current.teaching){if(x.type==='grammar')current.q={target:x.q,prompt:'Vyber správnou možnost.',choices:x.options,correct:x.c};else if(x.type==='sentence'){current.order=shuffle(x.tokens.map((t,i)=>({t,i})));current.q={target:x.cz,prompt:'Slož větu klikáním na jednotlivé části.'}}else current.q=getChoices(x,current.dir)}render()}
+function teachDone(){const x=current.x,v=st(x);v.seen=true;v.teach=false;v.due=state.step;save();current.teaching=false;if(x.type==='grammar')current.q={target:x.q,prompt:'Vyber správnou možnost.',choices:x.options,correct:x.c};else if(x.type==='sentence'){current.order=shuffle(x.tokens.map((t,i)=>({t,i})));current.q={target:x.cz,prompt:'Slož větu klikáním na jednotlivé části.'}}else current.q=getChoices(x,current.dir);render()}
+function mark(ok,chosen){if(answered)return;answered=true;current.ok=ok;current.chosen=chosen;const v=st(current.x);state.step++;state.total++;session.total++;v.attempts++;v.seen=true;v.last=state.step;if(ok){state.correct++;session.correct++;v.correct++;v.streak++;v.mask|=current.dir?2:1;v.due=state.step+Math.min(60,2**Math.min(v.streak,6));v.at=Date.now()+[0,60000,86400000,3*86400000,7*86400000,14*86400000,30*86400000][Math.min(v.streak,6)];v.teach=false}else{v.wrong++;v.streak=0;v.mask=0;v.due=state.step+1;v.at=Date.now();v.teach=v.wrong>=2}lastId=current.x.id;advanceFrontier();save();render()}
+function speak(j){if(!('speechSynthesis' in window)){return}const utter=new SpeechSynthesisUtterance(j);utter.lang='ja-JP';utter.rate=.82;const voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('ja'));if(voice)utter.voice=voice;speechSynthesis.cancel();speechSynthesis.speak(utter)}
+const listenButton=()=>('speechSynthesis' in window)?'<button class="secondary" id="listen" aria-label="Přehrát japonskou výslovnost">♪ Poslech</button>':'';
+function attachListen(x){if($('listen'))$('listen').onclick=()=>speak(x.type==='kana'&&['を','ヲ'].includes(x.j)?'お':x.j)}
+function header(){const g=groups[current?.x.group??state.frontier];$('stageNum').textContent=`${reviewGroup!==null?'Opakování · ':''}Fáze ${g.stage+1} z ${stages.length}`;$('stageName').textContent=stages[g.stage][0]+' · '+g.name;const m=groupProgress(g);$('groupCount').textContent=`${m} / ${g.items.length} zvládnuto`;$('bar').style.width=`${100*m/g.items.length}%`;$('progress').setAttribute('aria-valuenow',Math.round(100*m/g.items.length));$('totalStat').textContent=`Celkem: ${items.filter(mastered).length} / ${items.length} položek`;$('sessionStat').textContent=`V této relaci: ${session.correct}/${session.total}`;$('modeNote').textContent=reviewGroup!==null?'Opakuješ vybranou skupinu. V Pokroku se můžeš vrátit k hlavnímu kurzu.':state.placement?'Vstupní rozřazení hiragany: nejdřív ověřujeme, co už umíš.':'Po každé odpovědi dostaneš vysvětlení. Další otázky se přizpůsobí výsledkům.'}
+function render(){header();let x=current.x,c=$('card');if(current.teaching){c.innerHTML=`<div class="teach"><div class="tag">${st(x).attempts?'Krátké zopakování':'Nová látka'}</div><div class="target ${x.j.length>8?'long':''}" lang="ja">${esc(x.j)}</div><div class="reading">${esc(x.r)}</div><div class="meaning">${esc(x.meaning)}</div><p class="explain">${esc(x.e)}</p><div class="feedback-actions">${listenButton()}<button class="primary" id="try">Vyzkoušet si to →</button></div></div>`;attachListen(x);$('try').onclick=teachDone;return}
+let q=current.q,order=x.type==='sentence',jp=/[\u3040-\u30ff]/.test(q.target);let html=`<div class="question"><div class="tag">${esc(stages[groups[x.group].stage][1])}</div><p class="prompt">${esc(q.prompt)}</p><div class="target ${q.target.length>7?'long':''}" ${jp?'lang="ja"':''}>${esc(q.target)}</div></div>`;
+if(order){html+=`<div class="section" style="min-height:65px;margin-bottom:12px;display:flex;gap:6px;flex-wrap:wrap;align-items:center">${selection.length?selection.map((p,i)=>`<button class="secondary jp picked" data-i="${i}" ${answered?'disabled':''}>${esc(p.t)}</button>`).join(''):'<span class="meta">Tady se objeví tvoje věta.</span>'}</div><div class="options">${current.order.map(p=>`<button class="opt jp token" data-i="${p.i}" ${answered||selection.some(v=>v.i===p.i)?'disabled style="opacity:.45"':''}>${esc(p.t)}</button>`).join('')}</div>${!answered?'<div class="feedback-actions"><button class="secondary" id="undo" '+(!selection.length?'disabled':'')+'>Zpět</button><button class="primary" id="check" '+(selection.length!==x.tokens.length?'disabled':'')+'>Zkontrolovat</button></div>':''}`}
+else html+=`<div class="options">${q.choices.map((o,i)=>`<button class="opt ${/[\u3040-\u30ff]/.test(o)?'jp':''} ${answered?(i===q.correct?'correct':i===current.chosen?'wrong':'dim'):''}" data-i="${i}" ${answered?'disabled':''}>${esc(o)}</button>`).join('')}</div>`;
+if(!answered)html+='<button class="skip" id="skip">Nevím</button>';
+else html+=`<div class="feedback"><div class="status ${current.ok?'good':'bad'}">${current.ok?'✓ Správně!':current.chosen===-1?'○ Zopakujeme si to.':'✕ Tentokrát nesprávně.'}</div><div class="reading"><span lang="ja" class="jp">${esc(x.j)}</span> · ${esc(x.r)}</div><div class="meaning">${esc(x.meaning)}</div><p class="explain">${esc(x.e)}</p><div class="feedback-actions">${listenButton()}<button class="primary" id="next">Další otázka →</button></div></div>`;c.innerHTML=html;
+if(answered){$('next').onclick=next;attachListen(x);return} $('skip').onclick=()=>mark(false,-1);if(order){c.querySelectorAll('.token:not(:disabled)').forEach(b=>b.onclick=()=>{selection.push(current.order.find(p=>p.i===+b.dataset.i));render()});c.querySelectorAll('.picked').forEach(b=>b.onclick=()=>{selection.splice(+b.dataset.i,1);render()});$('undo').onclick=()=>{selection.pop();render()};$('check').onclick=()=>mark(selection.map(p=>p.t).join('|')===x.tokens.join('|'),selection.map(p=>p.t).join(' '))}else c.querySelectorAll('.opt').forEach(b=>b.onclick=()=>mark(+b.dataset.i===q.correct,+b.dataset.i))}
+function showMap(){view='map';$('study').hidden=true;$('overview').hidden=false;$('navMap').classList.add('active');$('navStudy').classList.remove('active');$('roadmap').innerHTML=stages.map(([title,desc],i)=>{const gs=groups.filter(g=>g.stage===i),all=gs.flatMap(g=>g.items),m=all.filter(mastered).length,unlocked=gs.some(g=>g.id<=state.frontier);return `<div class="section"><div class="section-head"><div><div class="eyebrow">${i+1}. fáze</div><h3>${esc(title)}</h3><div class="meta">${esc(desc)}</div></div><div class="meta">${unlocked?m+'/'+all.length:'🔒 Zamčeno'}</div></div><div class="track"><span style="width:${100*m/all.length}%"></span></div>${unlocked?`<div class="group-list">${gs.map(g=>`<button class="group-chip ${g.id===state.frontier?'current':groupProgress(g)===g.items.length?'passed':''}" data-g="${g.id}" ${g.id>state.frontier?'disabled':''}>${esc(g.name)} ${groupProgress(g)===g.items.length?'✓':''}</button>`).join('')}</div>`:''}</div>`}).join('');$('roadmap').querySelectorAll('button:not(:disabled)').forEach(b=>b.onclick=()=>{reviewGroup=+b.dataset.g===state.frontier?null:+b.dataset.g;showStudy(true)});const weak=items.filter(x=>st(x).wrong>0&&!mastered(x)).sort((a,b)=>st(b).wrong-st(a).wrong).slice(0,12);$('weakList').innerHTML=weak.length?weak.map(x=>`<span class="weak"><span lang="ja">${esc(x.j)}</span> <small class="meta">${esc(x.r)} · ${st(x).wrong}×</small></span>`).join(''):'<span class="meta">Zatím žádná nezvládnutá položka s chybou v odemčených skupinách.</span>'}
+function showStudy(force=false){view='study';$('study').hidden=false;$('overview').hidden=true;$('navStudy').classList.add('active');$('navMap').classList.remove('active');if(force||!current)next();else render()}
+$('navStudy').onclick=()=>{if(reviewGroup!==null){reviewGroup=null;showStudy(true)}else showStudy()};$('navMap').onclick=showMap;
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='nihongo-pokrok-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('toast').textContent='Záloha je připravena.'};$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;const s=validate(JSON.parse(await f.text()));if(!confirm('Nahradit současný pokrok pokrokem ze zálohy?'))return;state=s;session={total:0,correct:0};current=null;reviewGroup=null;save();showMap();$('toast').textContent='Záloha načtena.'}catch(err){$('toast').textContent='Soubor se nepodařilo načíst jako zálohu.'}finally{e.target.value=''}};$('reset').onclick=()=>{if(!confirm('Opravdu smazat dosavadní pokrok v tomto prohlížeči?'))return;state=empty();session={total:0,correct:0};current=null;reviewGroup=null;save();showStudy(true)};
+// Keyboard is optional, all actions are also accessible by touch.
+document.addEventListener('keydown',e=>{if(view!=='study'||e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.target.tagName==='BUTTON')return;if(e.key==='Enter'){const b=$('next')||$('try')||$('check');if(b&&!b.disabled)b.click()}if(/^[1-4]$/.test(e.key)&&!answered&&!current.teaching&&current.x.type!=='sentence'){const b=$('card').querySelector(`.opt[data-i="${+e.key-1}"]`);if(b)b.click()}});
+save();showStudy(true);
+</script></body></html>

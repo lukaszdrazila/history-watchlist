@@ -254,6 +254,7 @@ window.WATCHLIST_CS = {
     "1909": "1909",
     "1930": "1930",
     "1931": "1931",
+    "1933": "1933",
     "1942": "1942",
     "1987": "1987",
     "THE HISTORY WATCHLIST": "DĚJINY NA PLÁTNĚ",
@@ -422,7 +423,15 @@ window.WATCHLIST_CS = {
     "Elizabeth faces Catholic opposition and the threat posed by Philip II of Spain. The confrontation culminates in the defeat of the Spanish Armada in 1588.": "Alžběta čelí katolické opozici a hrozbě ze strany španělského krále Filipa II. Střet vrcholí porážkou španělské Armady v roce 1588.",
     "Australia": "Austrálie",
     "1939–1942": "1939–1942",
-    "A fictional romance set in northern Australia explores racial discrimination, the treatment of Indigenous children and the arrival of the Second World War, including the bombing of Darwin.": "Fiktivní romantický příběh ze severní Austrálie přibližuje rasovou diskriminaci, zacházení s dětmi původních obyvatel a dopady druhé světové války včetně bombardování Darwinu."
+    "A fictional romance set in northern Australia explores racial discrimination, the treatment of Indigenous children and the arrival of the Second World War, including the bombing of Darwin.": "Fiktivní romantický příběh ze severní Austrálie přibližuje rasovou diskriminaci, zacházení s dětmi původních obyvatel a dopady druhé světové války včetně bombardování Darwinu.",
+    "The Great War of Archimedes": "The Great War of Archimedes",
+    "A fictional mathematician challenges plans for a new battleship as rival factions in the Imperial Japanese Navy debate military spending and strategy. The story explores the political and institutional pressures behind Japan’s growing militarism.": "Fiktivní matematik zpochybňuje plány na stavbu nové bitevní lodi v době, kdy se uvnitř japonského císařského námořnictva střetávají různé představy o vojenských výdajích a strategii. Příběh přibližuje politické a institucionální tlaky provázející vzestup japonského militarismu.",
+    "The Emperor in August": "The Emperor in August",
+    "1945 (August)": "1945 (srpen)",
+    "As Japan faces defeat, Emperor Hirohito, the cabinet and military leaders confront the question of surrender. The film examines the conflict between civilian and military authority and the political decisions that bring the Pacific War to an end.": "Tváří v tvář porážce se císař Hirohito, vláda a armádní představitelé vyrovnávají s otázkou kapitulace Japonska. Film zachycuje střet civilní a vojenské moci a politická rozhodnutí, která ukončila válku v Tichomoří.",
+    "The Days": "Den po dni",
+    "2011 (March)": "2011 (březen)",
+    "The Fukushima Daiichi nuclear disaster is portrayed through the experiences of plant workers, company management and government officials. The series examines crisis management, institutional responsibility and the consequences of the earthquake and tsunami.": "Jaderná katastrofa ve Fukušimě je zachycena očima pracovníků elektrárny, vedení společnosti a vládních představitelů. Seriál se věnuje krizovému řízení, odpovědnosti institucí a důsledkům zemětřesení a tsunami."
   },
   "about": [
     "Od expanze starověkých říší přes středověké dynastické soupeření, náboženské konflikty a renesanci se postupně formuje svět moderních států. Evropské monarchie upevňují svou moc, rozšiřují impéria a centralizují správu, zatímco osvícenství a revoluce přinášejí nové představy o svrchovanosti, občanských právech a politickém zastoupení. Rozložení moci se mění i mimo Evropu, od sjednocení Japonska pod Tokugawy až po jeho rychlou modernizaci v 19. století.",

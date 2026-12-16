@@ -82,7 +82,7 @@ window.WATCHLIST_CS = {
       "Konec 70. až počátek 90. let",
       "Závěr studené války a thatcherismus",
       "Thatcherismus představuje zásadní obrat britského hospodářského a politického života a mění vztahy mezi státem, trhem a společností. Sovětský svaz čelí hospodářské stagnaci, nákladům vojenských závazků a rostoucí krizi legitimity. Černobylská katastrofa odhaluje důsledky utajování a selhání státní správy.",
-      "Pokusy o reformy a jednání o jaderných zbraních otevírají cestu ke zmírnění konfrontace mezi Východem a Západem. Roku 1989 občanská hnutí a politické krize podlamují komunistické vlády ve střední a východní Evropě a ukončují čtyři desetiletí rozdělení kontinentu."
+      "Pokusy o reformy a jednání o jaderných zbraních otevírají cestu ke zmírnění konfrontace mezi Východem a Západem. Roku 1989 občanská hnutí a politické krize podlamují komunistické vlády ve střední a východní Evropě a ukončují čtyři desetiletí rozdělení kontinentu. Demokratizační hnutí v Jižní Koreji roku 1987 zároveň ukazuje, že tlak občanské společnosti na autoritářské režimy nebyl omezen pouze na evropský kontinent."
     ],
     [
       "Globalizace a svět po studené válce",
@@ -179,7 +179,8 @@ window.WATCHLIST_CS = {
     "Tibetan history": "Tibetské dějiny",
     "Ukrainian history": "Ukrajinské dějiny",
     "United States history": "Dějiny Spojených států",
-    "Vietnamese history": "Vietnamské dějiny"
+    "Vietnamese history": "Vietnamské dějiny",
+    "Korean history": "Korejské dějiny"
   },
   "people": {
     "14th Dalai Lama": "14. dalajlama",
@@ -409,7 +410,19 @@ window.WATCHLIST_CS = {
     "The exposure of a student’s death in police custody galvanises the movement for democratic reforms in South Korea.": "Odhalení smrti studenta v policejní vazbě podněcuje hnutí za demokratické reformy v Jižní Koreji.",
     "The Spy Gone North": "The Spy Gone North",
     "1990s": "90. léta 20. století",
-    "A South Korean intelligence officer infiltrates North Korea’s political circles as tensions over its nuclear programme and inter-Korean relations intensify.": "Jihokorejský zpravodajec proniká do severokorejských politických kruhů v době rostoucího napětí kolem jaderného programu KLDR a mezikorejských vztahů."
+    "A South Korean intelligence officer infiltrates North Korea’s political circles as tensions over its nuclear programme and inter-Korean relations intensify.": "Jihokorejský zpravodajec proniká do severokorejských politických kruhů v době rostoucího napětí kolem jaderného programu KLDR a mezikorejských vztahů.",
+    "In preparation": "Připravované tituly",
+    "Films and series selected for possible future inclusion, arranged in historical order. They are not yet part of the main watchlist or progress statistics.": "Filmy a seriály vybrané k možnému budoucímu zařazení, seřazené podle historického děje. Zatím nejsou součástí hlavního seznamu ani statistik sledování.",
+    "All 140 viewing blocks are included below. Advanced filters and saved progress require JavaScript.": "Seznam obsahuje všech 140 bloků. Pokročilé filtry a ukládání postupu vyžadují JavaScript.",
+    "Elizabeth": "Královna Alžběta",
+    "1558–1569": "1558–1569",
+    "Elizabeth I ascends the English throne and consolidates her authority amid religious division, dynastic pressure and international rivalry. The film takes considerable dramatic liberties.": "Alžběta I. nastupuje na anglický trůn a upevňuje svou moc v době náboženských rozporů, dynastického tlaku a soupeření evropských mocností. Film si dovoluje výraznou dramatickou licenci.",
+    "Elizabeth: The Golden Age": "Královna Alžběta: Zlatý věk",
+    "1585–1588": "1585–1588",
+    "Elizabeth faces Catholic opposition and the threat posed by Philip II of Spain. The confrontation culminates in the defeat of the Spanish Armada in 1588.": "Alžběta čelí katolické opozici a hrozbě ze strany španělského krále Filipa II. Střet vrcholí porážkou španělské Armady v roce 1588.",
+    "Australia": "Austrálie",
+    "1939–1942": "1939–1942",
+    "A fictional romance set in northern Australia explores racial discrimination, the treatment of Indigenous children and the arrival of the Second World War, including the bombing of Darwin.": "Fiktivní romantický příběh ze severní Austrálie přibližuje rasovou diskriminaci, zacházení s dětmi původních obyvatel a dopady druhé světové války včetně bombardování Darwinu."
   },
   "about": [
     "Od expanze starověkých říší přes středověké dynastické soupeření, náboženské konflikty a renesanci se postupně formuje svět moderních států. Evropské monarchie upevňují svou moc, rozšiřují impéria a centralizují správu, zatímco osvícenství a revoluce přinášejí nové představy o svrchovanosti, občanských právech a politickém zastoupení. Rozložení moci se mění i mimo Evropu, od sjednocení Japonska pod Tokugawy až po jeho rychlou modernizaci v 19. století.",

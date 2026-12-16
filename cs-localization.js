@@ -40,7 +40,7 @@ window.WATCHLIST_CS = {
       "19. století",
       "Nacionalismus a industrializace",
       "Industrializace, rostoucí gramotnost a národní hnutí proměňují společenské a politické základy Evropy. Revoluce roku 1848 zpochybňují autoritu zavedených dynastií, zatímco britská konstituční monarchie se přizpůsobuje průmyslové společnosti. Habsburská monarchie čelí soupeřícím národním aspiracím a české národní obrození propojuje literaturu a kulturní identitu s politickou emancipací.",
-      "Mimo Evropu urychluje restaurace Meidži modernizaci Japonska a mění jeho postavení ve světě. Na konci století vědecký pokrok, masová politika i nevyřešené spory o identitu a rovnost ukazují možnosti i rozpory rodícího se moderního světa."
+      "Mimo Evropu urychluje restaurace Meidži modernizaci Japonska a mění jeho postavení ve světě. Na konci století vědecký pokrok, masová politika i nevyřešené spory o identitu a rovnost ukazují možnosti i rozpory rodícího se moderního světa. Ve Spojených státech občanská válka a zrušení otroctví zásadně proměňují ústavní uspořádání i zápas o občanská práva."
     ],
     [
       "Modernita, první světová válka a meziválečná demokracie",
@@ -434,7 +434,12 @@ window.WATCHLIST_CS = {
     "The Fukushima Daiichi nuclear disaster is portrayed through the experiences of plant workers, company management and government officials. The series examines crisis management, institutional responsibility and the consequences of the earthquake and tsunami.": "Jaderná katastrofa ve Fukušimě je zachycena očima pracovníků elektrárny, vedení společnosti a vládních představitelů. Seriál se věnuje krizovému řízení, odpovědnosti institucí a důsledkům zemětřesení a tsunami.",
     "Tora! Tora! Tora!": "Tora! Tora! Tora!",
     "1941 (December)": "1941 (prosinec)",
-    "The Japanese and American perspectives on the events leading to the attack on Pearl Harbor illuminate the breakdown of diplomacy and the intelligence failures surrounding the United States’ entry into the Second World War.": "Japonský a americký pohled na události před útokem na Pearl Harbor přibližuje selhání diplomacie a zpravodajských služeb v souvislosti se vstupem Spojených států do druhé světové války."
+    "The Japanese and American perspectives on the events leading to the attack on Pearl Harbor illuminate the breakdown of diplomacy and the intelligence failures surrounding the United States’ entry into the Second World War.": "Japonský a americký pohled na události před útokem na Pearl Harbor přibližuje selhání diplomacie a zpravodajských služeb v souvislosti se vstupem Spojených států do druhé světové války.",
+    "January–April 1865": "Leden–duben 1865",
+    "All 141 viewing blocks are included below. Advanced filters and saved progress require JavaScript.": "Seznam obsahuje všech 141 bloků. Pokročilé filtry a ukládání postupu vyžadují JavaScript.",
+    "1920s": "20. léta 20. století",
+    "A fictionalised espionage drama explores Korean resistance to Japanese colonial rule, the pressures of collaboration and the divided loyalties of individuals living under occupation.": "Beletrizované špionážní drama přibližuje korejský odpor proti japonské koloniální nadvládě, tlak na kolaboraci a rozpolcenou loajalitu lidí žijících pod okupací.",
+    "A fictional story of Korean independence fighters operating under Japanese colonial rule explores resistance, exile and collaboration in the context of Japan’s expansion into China.": "Fiktivní příběh korejských bojovníků za nezávislost za japonské koloniální nadvlády přibližuje odboj, exil a kolaboraci v kontextu japonské expanze do Číny."
   },
   "about": [
     "Od expanze starověkých říší přes středověké dynastické soupeření, náboženské konflikty a renesanci se postupně formuje svět moderních států. Evropské monarchie upevňují svou moc, rozšiřují impéria a centralizují správu, zatímco osvícenství a revoluce přinášejí nové představy o svrchovanosti, občanských právech a politickém zastoupení. Rozložení moci se mění i mimo Evropu, od sjednocení Japonska pod Tokugawy až po jeho rychlou modernizaci v 19. století.",

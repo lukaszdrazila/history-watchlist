@@ -355,7 +355,16 @@ window.WATCHLIST_CS = {
     "Films and series being considered for future inclusion. These titles are not yet part of the historical viewing order or progress statistics.": "Filmy a seriály zvažované pro budoucí zařazení. Zatím nejsou součástí chronologického seznamu ani statistik sledování.",
     "No titles under consideration yet.": "Zatím zde nejsou žádné zvažované tituly.",
     "All 139 viewing blocks are included below. Advanced filters and saved progress require JavaScript.": "Seznam obsahuje všech 139 bloků. Pokročilé filtry a ukládání postupu vyžadují JavaScript.",
-    "An independent selection of historical films and television series. Chronological, connected and global in outlook. Last updated: 16 December 2026.": "Nezávislý výběr historických filmů a seriálů. Chronologicky, v souvislostech a s celosvětovým přesahem. Poslední aktualizace: 16. prosince 2026."
+    "An independent selection of historical films and television series. Chronological, connected and global in outlook. Last updated: 16 December 2026.": "Nezávislý výběr historických filmů a seriálů. Chronologicky, v souvislostech a s celosvětovým přesahem. Poslední aktualizace: 16. prosince 2026.",
+    "Born on the Fourth of July": "Narozen 4. července",
+    "1960s–1970s": "60.–70. léta 20. století",
+    "Vietnam veteran Ron Kovic confronts the physical and political consequences of the war and becomes an anti-war activist. The film connects the Vietnam War with the changing mood of American society.": "Vietnamský veterán Ron Kovic se vyrovnává s následky války a stává se protiválečným aktivistou. Film propojuje válku ve Vietnamu s proměnou americké společnosti.",
+    "BlacKkKlansman": "BlacKkKlansman",
+    "Late 1970s": "Konec 70. let 20. století",
+    "Inspired by Ron Stallworth’s investigation of the Ku Klux Klan in Colorado Springs, the film examines racism, policing and white supremacist movements in the United States.": "Příběh inspirovaný vyšetřováním Rona Stallwortha v Colorado Springs přibližuje rasismus, práci policie a působení bělošských extremistických hnutí ve Spojených státech.",
+    "Hidden Figures": "Skrytá čísla",
+    "Early 1960s": "Počátek 60. let 20. století",
+    "Katherine Johnson, Dorothy Vaughan and Mary Jackson contribute to the American space programme at NASA amid racial segregation and discrimination against women. The film connects the Space Race with the struggle for civil rights.": "Katherine Johnsonová, Dorothy Vaughanová a Mary Jacksonová se podílejí na americkém vesmírném programu NASA navzdory rasové segregaci a diskriminaci žen. Film propojuje vesmírné závody s bojem za občanská práva."
   },
   "about": [
     "Od expanze starověkých říší přes středověké dynastické soupeření, náboženské konflikty a renesanci se postupně formuje svět moderních států. Evropské monarchie upevňují svou moc, rozšiřují impéria a centralizují správu, zatímco osvícenství a revoluce přinášejí nové představy o svrchovanosti, občanských právech a politickém zastoupení. Rozložení moci se mění i mimo Evropu, od sjednocení Japonska pod Tokugawy až po jeho rychlou modernizaci v 19. století.",

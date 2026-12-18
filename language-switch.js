@@ -43,7 +43,7 @@ window.setupWatchlistLanguage = function setupWatchlistLanguage(data,searchIndex
   }
   for(const card of $$('.entry')){
     const id=Number(card.dataset.entry),x=byEntry.get(id);if(!x)continue;
-    const ctitle=title(x),cperiod=period(x.period),cfocus=D[id];
+    const ctitle=title(x).replace(/\b((?:S\d+E|S|E)\d+) to ((?:S\d+E|S|E)\d+)\b/g,'$1 až $2'),cperiod=period(x.period),cfocus=D[id];
     text($('.entry-title',card),ctitle);text($('.entry-focus',card),cfocus);
     const kind=$('.entry-kind',card);text(kind,x.type==='film'?'Film':'Seriál');
     const date=$('.entry-date span:first-child',card);

@@ -100,6 +100,7 @@ window.WATCHLIST_CS = {
     ]
   ],
   "titles": {
+    "142": "Bitva u Midway",
     "1": "Alexandr Veliký",
     "4": "Království nebeské",
     "5": "Hlas pro římského krále",
@@ -183,6 +184,10 @@ window.WATCHLIST_CS = {
     "Korean history": "Korejské dějiny"
   },
   "people": {
+    "Chester W. Nimitz": "Chester W. Nimitz",
+    "Isoroku Yamamoto": "Isoroku Jamamoto",
+    "Edwin T. Layton": "Edwin T. Layton",
+    "Richard H. Best": "Richard H. Best",
     "14th Dalai Lama": "14. dalajlama",
     "Alexander I of Russia": "Alexandr I.",
     "Alexander the Great": "Alexandr Veliký",
@@ -436,7 +441,7 @@ window.WATCHLIST_CS = {
     "1941 (December)": "1941 (prosinec)",
     "The Japanese and American perspectives on the events leading to the attack on Pearl Harbor illuminate the breakdown of diplomacy and the intelligence failures surrounding the United States’ entry into the Second World War.": "Japonský a americký pohled na události před útokem na Pearl Harbor přibližuje selhání diplomacie a zpravodajských služeb v souvislosti se vstupem Spojených států do druhé světové války.",
     "January–April 1865": "Leden–duben 1865",
-    "All 141 viewing blocks are included below. Advanced filters and saved progress require JavaScript.": "Seznam obsahuje všech 141 bloků. Pokročilé filtry a ukládání postupu vyžadují JavaScript.",
+    "All 142 viewing blocks are included below. Advanced filters and saved progress require JavaScript.": "Seznam obsahuje všech 142 bloků. Pokročilé filtry a ukládání postupu vyžadují JavaScript.",
     "1920s": "20. léta 20. století",
     "A fictionalised espionage drama explores Korean resistance to Japanese colonial rule, the pressures of collaboration and the divided loyalties of individuals living under occupation.": "Beletrizované špionážní drama přibližuje korejský odpor proti japonské koloniální nadvládě, tlak na kolaboraci a rozpolcenou loajalitu lidí žijících pod okupací.",
     "A fictional story of Korean independence fighters operating under Japanese colonial rule explores resistance, exile and collaboration in the context of Japan’s expansion into China.": "Fiktivní příběh korejských bojovníků za nezávislost za japonské koloniální nadvlády přibližuje odboj, exil a kolaboraci v kontextu japonské expanze do Číny.",
